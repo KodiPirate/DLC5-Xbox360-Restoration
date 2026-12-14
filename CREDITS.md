@@ -1,6 +1,6 @@
 # Credits
 
-- **ThePirateDylan (Project Maintainer)** — Zombies Declassified: Xbox 360 Restoration; project development, restoration, and backporting of applicable fixes and texture improvements.
+- **KodiPirate (Project Maintainer)** — Zombies Declassified: Xbox 360 Restoration; project development, restoration, and backporting of applicable fixes and texture improvements.
 - Call of Duty: Black Ops II and all original game assets — Treyarch / Activision
   (fan project; not affiliated with or endorsed by Activision)
 - Music — Kevin Sherwood
