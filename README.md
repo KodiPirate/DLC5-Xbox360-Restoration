@@ -10,7 +10,7 @@ The goal is to create the most complete and polished version of DLC 5 possible o
 
 | Component | Status |
 |---|---|
-| Original Xbox 360 DLC 5 alpha | Restoration in progress |
+| Original Xbox 360 DLC 5 alpha | In progress |
 | Texture corrections and backports | In progress |
 | Bug fixes based on Plutonium's work | In progress |
 | Map-specific improvements | In progress |
